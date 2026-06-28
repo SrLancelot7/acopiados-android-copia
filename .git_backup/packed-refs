@@ -1,0 +1,7 @@
+# pack-refs with: peeled fully-peeled sorted 
+6dd93028541586242d1855d2046346033aa7b543 refs/remotes/origin/Rodrigo
+e24b214227bd49495ed2f6f4e41d1104f89e1e84 refs/remotes/origin/benja
+e97c3c4332440895920210fad8b6b5441f4dae3f refs/remotes/origin/dev
+a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 refs/remotes/origin/main
+e97c3c4332440895920210fad8b6b5441f4dae3f refs/remotes/origin/qa
+9e2c9c39a02192269a6dbbffeebcc9307127e6be refs/remotes/origin/vicente-branch

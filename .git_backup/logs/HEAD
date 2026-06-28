@@ -1,0 +1,34 @@
+0000000000000000000000000000000000000000 a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 Sebastian Leon <sleon2001712@gmail.com> 1781990853 -0400	clone: from github.com:vicente-ai/acopiados-android.git
+a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 Sebastian Leon <sleon2001712@gmail.com> 1781991694 -0400	checkout: moving from main to sleon
+a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 e24b214227bd49495ed2f6f4e41d1104f89e1e84 Sebastian Leon <sleon2001712@gmail.com> 1781991736 -0400	merge origin/benja: Fast-forward (no commit created; -m option ignored)
+e24b214227bd49495ed2f6f4e41d1104f89e1e84 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1781994721 -0400	commit: conexion con laravel
+5d78f36e1a514ad457dbc12bc11288d50bad6715 e97c3c4332440895920210fad8b6b5441f4dae3f Sebastian Leon <sleon2001712@gmail.com> 1781995723 -0400	checkout: moving from sleon to dev
+e97c3c4332440895920210fad8b6b5441f4dae3f 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1781995757 -0400	merge sleon: Fast-forward (no commit created; -m option ignored)
+5d78f36e1a514ad457dbc12bc11288d50bad6715 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1781995787 -0400	checkout: moving from dev to sleon
+5d78f36e1a514ad457dbc12bc11288d50bad6715 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1782170918 -0400	checkout: moving from sleon to dev
+5d78f36e1a514ad457dbc12bc11288d50bad6715 a971fde12f21f2f3a79499053bd9af32da9842d3 Sebastian Leon <sleon2001712@gmail.com> 1782170932 -0400	pull origin dev: Fast-forward
+a971fde12f21f2f3a79499053bd9af32da9842d3 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1782170940 -0400	checkout: moving from dev to sleon
+5d78f36e1a514ad457dbc12bc11288d50bad6715 a971fde12f21f2f3a79499053bd9af32da9842d3 Sebastian Leon <sleon2001712@gmail.com> 1782170944 -0400	pull origin dev: Fast-forward
+a971fde12f21f2f3a79499053bd9af32da9842d3 e24b214227bd49495ed2f6f4e41d1104f89e1e84 Sebastian Leon <sleon2001712@gmail.com> 1782171540 -0400	checkout: moving from sleon to benja
+e24b214227bd49495ed2f6f4e41d1104f89e1e84 00038d8b375ac42e5d1f56479fce7ae871d530bf Sebastian Leon <sleon2001712@gmail.com> 1782171550 -0400	pull origin benja: Fast-forward
+00038d8b375ac42e5d1f56479fce7ae871d530bf a971fde12f21f2f3a79499053bd9af32da9842d3 Sebastian Leon <sleon2001712@gmail.com> 1782172059 -0400	checkout: moving from benja to sleon
+a971fde12f21f2f3a79499053bd9af32da9842d3 d770fc38a686c5c10477285b9102dc003ad0c97d Sebastian Leon <sleon2001712@gmail.com> 1782179362 -0400	commit: Busqueda de recursos
+d770fc38a686c5c10477285b9102dc003ad0c97d e7707fb309b905f1d045d000240a024a04724ecb Sebastian Leon <sleon2001712@gmail.com> 1782343500 -0400	commit: agregado registro de donaciones
+e7707fb309b905f1d045d000240a024a04724ecb a971fde12f21f2f3a79499053bd9af32da9842d3 Sebastian Leon <sleon2001712@gmail.com> 1782349429 -0400	checkout: moving from sleon to dev
+a971fde12f21f2f3a79499053bd9af32da9842d3 db925f602644fb4a40735ebcbec80428c1b27544 Sebastian Leon <sleon2001712@gmail.com> 1782349439 -0400	pull origin dev: Fast-forward
+db925f602644fb4a40735ebcbec80428c1b27544 e7707fb309b905f1d045d000240a024a04724ecb Sebastian Leon <sleon2001712@gmail.com> 1782349467 -0400	checkout: moving from dev to sleon
+e7707fb309b905f1d045d000240a024a04724ecb 6dff2ef3982d9539058dc6b9fc69117dd61ccd24 Sebastian Leon <sleon2001712@gmail.com> 1782349489 -0400	merge dev: Merge made by the 'ort' strategy.
+6dff2ef3982d9539058dc6b9fc69117dd61ccd24 d9421b1feadfc92d933ae1b9d3bbc766df9132bc Sebastian Leon <sleon2001712@gmail.com> 1782358137 -0400	commit: arreglar Donacion de recursos
+d9421b1feadfc92d933ae1b9d3bbc766df9132bc f00975b470768da7e6b52d0e0f274c94c298da74 Sebastian Leon <sleon2001712@gmail.com> 1782358577 -0400	commit: agregada funcion solicitar Recursos
+f00975b470768da7e6b52d0e0f274c94c298da74 db925f602644fb4a40735ebcbec80428c1b27544 Sebastian Leon <sleon2001712@gmail.com> 1782358651 -0400	checkout: moving from sleon to dev
+db925f602644fb4a40735ebcbec80428c1b27544 f00975b470768da7e6b52d0e0f274c94c298da74 Sebastian Leon <sleon2001712@gmail.com> 1782358680 -0400	merge sleon: Fast-forward (no commit created; -m option ignored)
+f00975b470768da7e6b52d0e0f274c94c298da74 f00975b470768da7e6b52d0e0f274c94c298da74 Sebastian Leon <sleon2001712@gmail.com> 1782445487 -0400	checkout: moving from dev to dev
+f00975b470768da7e6b52d0e0f274c94c298da74 8061d0dd739854c5d72cf7542cbdb94cf48e64ec Sebastian Leon <sleon2001712@gmail.com> 1782445495 -0400	pull origin dev: Fast-forward
+8061d0dd739854c5d72cf7542cbdb94cf48e64ec 8061d0dd739854c5d72cf7542cbdb94cf48e64ec Sebastian Leon <sleon2001712@gmail.com> 1782507233 -0400	checkout: moving from dev to dev
+8061d0dd739854c5d72cf7542cbdb94cf48e64ec 71391b61f0a2a31a0c705b5e26844213acf76551 Sebastian Leon <sleon2001712@gmail.com> 1782507240 -0400	pull origin dev: Fast-forward
+71391b61f0a2a31a0c705b5e26844213acf76551 f3e6b62c99b43c8ad9b58ad324e760b24c041402 Sebastian Leon <sleon2001712@gmail.com> 1782512135 -0400	pull origin dev: Fast-forward
+f3e6b62c99b43c8ad9b58ad324e760b24c041402 def31f048784d5218f3b47228c577f1e4380825e Sebastian Leon <sleon2001712@gmail.com> 1782517238 -0400	pull origin dev: Fast-forward
+def31f048784d5218f3b47228c577f1e4380825e 0979b9d72937da77b34e99277e0f3e0f2eaee1e7 Sebastian Leon <sleon2001712@gmail.com> 1782518787 -0400	pull origin dev: Fast-forward
+0979b9d72937da77b34e99277e0f3e0f2eaee1e7 1bf756c6b0b7d2aa791568c1daa1784bf84d09a3 Sebastian Leon <sleon2001712@gmail.com> 1782521220 -0400	pull origin dev: Fast-forward
+1bf756c6b0b7d2aa791568c1daa1784bf84d09a3 a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 Sebastian Leon <sleon2001712@gmail.com> 1782522698 -0400	checkout: moving from dev to main
+a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 1bf756c6b0b7d2aa791568c1daa1784bf84d09a3 Sebastian Leon <sleon2001712@gmail.com> 1782522708 -0400	pull origin main: Fast-forward

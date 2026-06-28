@@ -1,0 +1,32 @@
+# Logs & Caches
+*.log
+.DS_Store
+Thumbs.db
+
+# Local configuration
+local.properties
+
+# IDEs, Editors & Agents
+*.iml
+.gradle/
+.idea/
+.agents/
+.claude/
+.gemini/
+.github/
+.cursor/
+.vscode/
+.codex/
+.nova/
+.zed/
+
+# Dependencies & Build artifacts
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+graphify-out/
+
+# Development Markdown files (Except README)
+*.md
+!README.md

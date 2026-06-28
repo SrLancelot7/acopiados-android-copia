@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding general -->
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+
+    <!-- Padding horizontal de pantalla -->
+    <dimen name="screen_horizontal_padding">16dp</dimen>
+
+    <!-- Bordes redondeados -->
+    <dimen name="corner_small">8dp</dimen>
+    <dimen name="corner_medium">12dp</dimen>
+    <dimen name="corner_large">16dp</dimen>
+    <dimen name="corner_xlarge">20dp</dimen>
+
+    <!-- Alturas de botones -->
+    <dimen name="btn_height_default">52dp</dimen>
+    <dimen name="btn_height_small">44dp</dimen>
+
+    <!-- Tamaños de iconos -->
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="icon_size_medium">22dp</dimen>
+    <dimen name="icon_size_large">28dp</dimen>
+
+    <!-- TopBar -->
+    <dimen name="topbar_height">64dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_elevation_default">4dp</dimen>
+    <dimen name="card_elevation_high">8dp</dimen>
+</resources>

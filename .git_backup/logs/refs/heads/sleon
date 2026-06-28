@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 Sebastian Leon <sleon2001712@gmail.com> 1781991686 -0400	branch: Created from main
+a576a0c93cb46410cf9f1aa70aa5397d03eaefb7 e24b214227bd49495ed2f6f4e41d1104f89e1e84 Sebastian Leon <sleon2001712@gmail.com> 1781991736 -0400	merge origin/benja: Fast-forward (no commit created; -m option ignored)
+e24b214227bd49495ed2f6f4e41d1104f89e1e84 5d78f36e1a514ad457dbc12bc11288d50bad6715 Sebastian Leon <sleon2001712@gmail.com> 1781994721 -0400	commit: conexion con laravel
+5d78f36e1a514ad457dbc12bc11288d50bad6715 a971fde12f21f2f3a79499053bd9af32da9842d3 Sebastian Leon <sleon2001712@gmail.com> 1782170944 -0400	pull origin dev: Fast-forward
+a971fde12f21f2f3a79499053bd9af32da9842d3 d770fc38a686c5c10477285b9102dc003ad0c97d Sebastian Leon <sleon2001712@gmail.com> 1782179362 -0400	commit: Busqueda de recursos
+d770fc38a686c5c10477285b9102dc003ad0c97d e7707fb309b905f1d045d000240a024a04724ecb Sebastian Leon <sleon2001712@gmail.com> 1782343500 -0400	commit: agregado registro de donaciones
+e7707fb309b905f1d045d000240a024a04724ecb 6dff2ef3982d9539058dc6b9fc69117dd61ccd24 Sebastian Leon <sleon2001712@gmail.com> 1782349489 -0400	merge dev: Merge made by the 'ort' strategy.
+6dff2ef3982d9539058dc6b9fc69117dd61ccd24 d9421b1feadfc92d933ae1b9d3bbc766df9132bc Sebastian Leon <sleon2001712@gmail.com> 1782358137 -0400	commit: arreglar Donacion de recursos
+d9421b1feadfc92d933ae1b9d3bbc766df9132bc f00975b470768da7e6b52d0e0f274c94c298da74 Sebastian Leon <sleon2001712@gmail.com> 1782358577 -0400	commit: agregada funcion solicitar Recursos

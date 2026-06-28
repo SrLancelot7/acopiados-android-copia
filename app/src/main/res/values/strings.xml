@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App general -->
+    <string name="app_name">Acopiados</string>
+    <string name="app_title">ACOPIADOS</string>
+    <string name="app_subtitle">Conectando ayuda donde más se necesita</string>
+
+    <!-- Botones comunes -->
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_accept">Aceptar</string>
+    <string name="btn_contact">Contactar</string>
+    <string name="btn_edit_profile">Editar perfil</string>
+    <string name="btn_donate">Donar</string>
+    <string name="btn_back">Volver</string>
+    <string name="btn_close">Cerrar</string>
+
+    <!-- Etiquetas de estado -->
+    <string name="label_open">Abierto</string>
+    <string name="label_full">Lleno</string>
+    <string name="label_closed">Cerrado</string>
+    <string name="label_available">Disponible</string>
+    <string name="label_required">Requerido</string>
+    <string name="label_quantity">Cantidad</string>
+    <string name="label_centers">Centros</string>
+    <string name="label_concepcion">Concepción, Chile</string>
+    <string name="label_urgent">Se necesita urgente</string>
+
+    <!-- Capacidades -->
+    <string name="cap_alta">Alta</string>
+    <string name="cap_media">Media</string>
+    <string name="cap_baja">Baja</string>
+
+    <!-- Filtros -->
+    <string name="filter_all">Todos</string>
+    <string name="filter_educativo">Educativo</string>
+    <string name="filter_religioso">Religioso</string>
+    <string name="filter_comunitario">Comunitario</string>
+    <string name="filter_emergencias">Emergencias</string>
+    <string name="filter_deportivo">Deportivo</string>
+    <string name="filter_alimentos">Alimentos</string>
+    <string name="filter_ropa">Ropa/Abrigo</string>
+    <string name="filter_salud">Salud</string>
+    <string name="filter_higiene">Higiene</string>
+
+    <!-- Nombres de centros de acopio -->
+    <string name="centro_bellavista">Escuela Bellavista</string>
+    <string name="centro_parroquia">Parroquia San Pedro</string>
+    <string name="centro_vecinal">Sede Vecinal Las Heras</string>
+    <string name="centro_bomberos">Cuartel Bomberos Concepción</string>
+    <string name="centro_club">Club Deportivo Norte</string>
+
+    <!-- Ubicaciones -->
+    <string name="loc_concepcion_centro">Concepción Centro</string>
+    <string name="loc_barrio_norte">Barrio Norte</string>
+    <string name="loc_las_heras">Las Heras</string>
+    <string name="loc_arturo_prat">Av. Arturo Prat</string>
+    <string name="loc_sector_norte">Sector Norte</string>
+    <string name="loc_concepcion">Concepción</string>
+
+    <!-- Nombres de recursos -->
+    <string name="recurso_agua">Agua embotellada</string>
+    <string name="recurso_frazadas">Frazadas</string>
+    <string name="recurso_arroz">Arroz (kg)</string>
+    <string name="recurso_botiquin">Botiquín primeros auxilios</string>
+    <string name="recurso_ropa_infantil">Ropa infantil</string>
+    <string name="recurso_panales">Pañales</string>
+
+    <!-- Recursos en vista de centro -->
+    <string name="rc_agua">Agua embotellada</string>
+    <string name="rc_arroz">Arroz</string>
+    <string name="rc_frazadas">Frazadas</string>
+    <string name="rc_ropa_infantil">Ropa infantil</string>
+    <string name="rc_medicamentos">Medicamentos</string>
+    <string name="rc_panales">Pañales talla M</string>
+    <string name="rc_calzado">Calzado adulto</string>
+    <string name="unit_litros">litros</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_bolsas">bolsas</string>
+
+    <!-- Barra superior -->
+    <string name="topbar_profile">Mi Perfil</string>
+    <string name="topbar_settings">Ajustes</string>
+    <string name="topbar_logo">Logo Acopiados</string>
+
+    <!-- Feed de Novedades -->
+    <string name="feed_title">Novedades</string>
+    <string name="feed_subtitle">Últimas publicaciones de los centros</string>
+    <string name="feed_post_time_recent">Hace poco</string>
+    <string name="feed_post_time_hours">Hace %1$d horas</string>
+    <string name="feed_post_time_days">Hace %1$d días</string>
+    <string name="feed_empty">No hay publicaciones recientes</string>
+    <string name="btn_see_more">Ver más</string>
+    <string name="home_feed_title">Novedades y Avisos</string>
+    <string name="home_feed_subtitle">Entérate de lo que necesitan los centros hoy</string>
+
+    <!-- Configuración -->
+    <string name="config_title">Configuración</string>
+    <string name="config_get_help">Obtener ayuda</string>
+    <string name="config_logout">Cerrar sesión</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_forgot">¿Olvidé mi contraseña?</string>
+    <string name="login_btn">Iniciar Sesión</string>
+    <string name="login_no_account">¿No tienes una cuenta? </string>
+    <string name="login_register_link">Regístrate</string>
+
+    <!-- Registro -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Únete a la red de ayuda solidaria</string>
+    <string name="register_name">Nombre completo</string>
+    <string name="register_confirm_password">Confirmar contraseña</string>
+    <string name="register_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="register_btn">Registrarme</string>
+    <string name="register_have_account">Ya tengo una cuenta – </string>
+    <string name="register_login_link">Iniciar Sesión</string>
+
+    <!-- Inicio / Home -->
+    <string name="home_greeting">Bienvenida, Elena</string>
+    <string name="home_question">¿Cómo deseas ayudar hoy?</string>
+    <string name="home_active_centers">%d centros activos</string>
+    <string name="home_map_section">Mapa de centros cercanos</string>
+    <string name="home_map_marker">Centro de Acopio Concepción</string>
+    <string name="home_actions_section">Acciones rápidas</string>
+    <string name="home_locate_title">Ubicar Centros Cercanos</string>
+    <string name="home_locate_subtitle">Encuentra el centro de acopio más próximo a ti</string>
+    <string name="home_search_centers_title">Buscar Centros</string>
+    <string name="home_search_centers_subtitle">Filtra por tipo y zona</string>
+    <string name="home_search_recursos_title">Ver Recursos</string>
+    <string name="home_search_recursos_subtitle">Consulta disponibilidad</string>
+    <string name="home_donate_title">Registrar Donación</string>
+    <string name="home_donate_subtitle">Tu aporte marca la diferencia</string>
+
+    <!-- Registrar Donación -->
+    <string name="donate_title">Registrar Nueva Donación</string>
+    <string name="donate_destination">Centro de Destino</string>
+    <string name="donate_center_bellavista">Escuela Bellavista (Recomendado)</string>
+    <string name="donate_center_parroquial">Centro Parroquial San Pedro</string>
+    <string name="donate_center_vecinal">Sede Vecinal Las Heras</string>
+    <string name="donate_center_bomberos">Bomberos Concepción</string>
+    <string name="donate_tipo_label">Tipo de Aporte</string>
+    <string name="donate_tipo_bienes">Bienes Materiales</string>
+    <string name="donate_tipo_monetario">Aporte Monetario</string>
+    <string name="donate_desc_bienes">Descripción de los artículos</string>
+    <string name="donate_desc_monetario">Información del aporte</string>
+    <string name="donate_placeholder_bienes">Ej: 5 kilos de arroz, 2 botellas de agua…</string>
+    <string name="donate_placeholder_monetario">Ej: $50.000 transferencia bancaria…</string>
+    <string name="donate_info_banner">Al registrar tu donación, el centro recibirá una notificación para agilizar la recepción. Deberás presentar tu código de donante al llegar.</string>
+    <string name="donate_btn_confirm">Confirmar Aviso</string>
+
+    <!-- Búsqueda de centros -->
+    <string name="search_centros_title">Búsqueda de Centros</string>
+    <string name="search_centros_hint">Buscar centro…</string>
+    <string name="search_centros_results">%d centros encontrados</string>
+    <string name="search_centros_capacity">Capacidad: %s</string>
+
+    <!-- Búsqueda de recursos -->
+    <string name="search_recursos_title">Búsqueda de Recursos</string>
+    <string name="search_recursos_hint">Buscar recurso…</string>
+    <string name="search_recursos_results">%d recursos encontrados</string>
+    <string name="search_recursos_only_available">Solo disponibles</string>
+
+    <!-- Solicitar recursos -->
+    <string name="solicitar_title">Solicitar Recursos</string>
+    <string name="solicitar_center_label">Centro de Acopio</string>
+    <string name="solicitar_center_name">Acopio Concepción</string>
+    <string name="solicitar_search_hint">Buscar recurso para agregar</string>
+    <string name="solicitar_items_label">Artículos solicitados</string>
+    <string name="solicitar_empty">Sin artículos agregados</string>
+    <string name="solicitar_success_title">Solicitud Enviada</string>
+    <string name="solicitar_success_msg">Tu solicitud de recursos ha sido enviada al centro %s. Recibirás confirmación pronto.</string>
+
+    <!-- Vista de centro -->
+    <string name="vista_centro_name">Escuela Bellavista</string>
+    <string name="vista_centro_open">Abierto</string>
+    <string name="vista_centro_location">Concepción Centro</string>
+    <string name="vista_centro_hours">Lun–Vie 9:00–18:00</string>
+    <string name="vista_centro_phone">+56 9 1234 5678</string>
+    <string name="vista_centro_cap">Cap. Alta</string>
+    <string name="vista_centro_desc">Centro habilitado como punto de acopio de emergencia. Recibe donaciones de alimentos, ropa y artículos de primera necesidad. Personal voluntario presente en horario de atención.</string>
+    <string name="vista_tab_disponible">Disponible (%d)</string>
+    <string name="vista_tab_requeridos">Requeridos (%d)</string>
+    <string name="vista_btn_solicitar">Necesito recursos</string>
+
+    <!-- Mapa -->
+    <string name="map_title">Centros de Acopio</string>
+    <string name="map_subtitle">Concepción, Chile</string>
+    <string name="map_active_count">%d activos</string>
+    <string name="map_list_title">Centros en el mapa</string>
+    <string name="map_my_location">Mi ubicación</string>
+    <string name="map_marker_main">Centro de Acopio Concepción</string>
+    <string name="map_center_bellavista">Escuela Bellavista</string>
+    <string name="map_center_parroquia">Parroquia San Pedro</string>
+    <string name="map_center_bomberos">Cuartel Bomberos</string>
+    <string name="map_center_vecinal">Sede Vecinal Las Heras</string>
+
+    <!-- Perfil -->
+    <string name="profile_initials">ER</string>
+    <string name="profile_name">Elena Rodríguez</string>
+    <string name="profile_verified">Perfil Verificado</string>
+    <string name="profile_role">Coordinadora General de Acopio</string>
+    <string name="profile_org">Cruz Roja – Filial Principal</string>
+    <string name="profile_experience">12 años exp.</string>
+    <string name="profile_stat_donations_value">125T</string>
+    <string name="profile_stat_families_value">4.500+</string>
+    <string name="profile_stat_efficiency_value">98%%</string>
+    <string name="profile_stat_donations_label">Donaciones</string>
+    <string name="profile_stat_families_label">Solicitudes</string>
+    <string name="profile_stat_efficiency_label">Eficiencia</string>
+    <string name="profile_about_title">Sobre Mí</string>
+    <string name="profile_about_text">Especialista en logística y gestión de recursos en situaciones de desastre con más de 10 años de experiencia. Mi objetivo es asegurar que cada donación llegue de manera eficiente y transparente a quienes más lo necesitan durante emergencias.</string>
+    <string name="profile_transparency_title">Transparencia Total</string>
+    <string name="profile_transparency_text">Perfil auditado y verificado por la plataforma. Datos revisados regularmente.</string>
+    <string name="profile_testimonials_title">Testimonios</string>
+    <string name="profile_testimonial_1">\"La capacidad de organización de Elena es increíble. Bajo su liderazgo el centro funcionó sin problemas.\"</string>
+    <string name="profile_testimonial_1_name">Carlos Méndez</string>
+    <string name="profile_testimonial_1_role">Voluntario</string>
+    <string name="profile_testimonial_2">\"Transparencia total en el manejo de recursos. Una profesional confiable y dedicada.\"</string>
+    <string name="profile_testimonial_2_name">Municipalidad de Tomé</string>
+    <string name="profile_testimonial_2_role">Socio Institucional</string>
+
+    <!-- Notificaciones -->
+    <string name="notif_title">Notificaciones</string>
+    <string name="notif_subtitle">Tus avisos recientes</string>
+    <string name="notif_empty">Sin notificaciones</string>
+
+    <!-- Feed -->
+    <string name="feed_campaigns_title">Campañas activas</string>
+    <string name="feed_post_urgente">URGENTE</string>
+    <string name="feed_comment_placeholder">Escribe un comentario...</string>
+
+    <!-- Home -->
+    <string name="home_novedades_title">Novedades</string>
+    <string name="home_novedades_subtitle">Últimas publicaciones de todos los centros</string>
+    <string name="home_solicitar_title">Solicitar Recursos</string>
+    <string name="home_solicitar_subtitle">Pide lo que necesites de un centro</string>
+
+    <!-- Vista Centro -->
+    <string name="vista_centro_screen_title">Detalle del Centro</string>
+    <string name="vista_centro_publicaciones">Publicaciones del Centro</string>
+    <string name="vista_centro_no_publicaciones">Aún no hay publicaciones</string>
+    <string name="vista_centro_reintentar">Reintentar</string>
+    <string name="vista_centro_capacidad">Capacidad: %s</string>
+    <string name="vista_centro_no_informado">No informado</string>
+    <string name="vista_centro_sin_descripcion">Sin descripción disponible.</string>
+    <string name="vista_comment_placeholder">Escribe un comentario...</string>
+    <string name="metricas_title">Metricas de rendimiento</string>
+    <string name="metricas_loading">Cargando metricas...</string>
+    <string name="metricas_publicaciones">Publicaciones</string>
+    <string name="metricas_comentarios">Comentarios</string>
+    <string name="metricas_donaciones">Donaciones</string>
+    <string name="metricas_solicitudes">Solicitudes</string>
+    <string name="metricas_suscripciones">Suscriptores</string>
+    <string name="metricas_reacciones">Reacciones</string>
+
+    <!-- Perfil -->
+    <string name="profile_edit_title">Editar Perfil</string>
+    <string name="profile_field_email">Correo electrónico</string>
+    <string name="profile_field_phone">Teléfono</string>
+    <string name="profile_save">Guardar</string>
+    <string name="profile_info_section">Información de cuenta</string>
+    <string name="profile_centro_asociado">Centro asociado</string>
+    <string name="profile_logout">Cerrar Sesión</string>
+
+    <!-- Donación -->
+    <string name="donate_step1_question">¿A dónde irá tu donación?</string>
+    <string name="donate_step1_center_label">Centro de Acopio Destino</string>
+    <string name="donate_step1_desc_label">Descripción o detalles adicionales</string>
+    <string name="donate_step1_desc_placeholder">Ej: Donación de víveres para la comunidad...</string>
+    <string name="donate_step1_btn_cancel">Cancelar</string>
+    <string name="donate_step1_btn_next">Siguiente</string>
+    <string name="donate_step2_title">Resumen de tu Donación</string>
+    <string name="donate_step2_add_btn">Agregar Recursos al Ticket</string>
+    <string name="donate_step2_empty">No has agregado ningún recurso todavía</string>
+    <string name="donate_step2_btn_confirm">Confirmar Donación</string>
+    <string name="donate_step3_search_placeholder">Buscar recurso...</string>
+    <string name="donate_step3_not_found">No se encontraron recursos en esta categoría</string>
+    <string name="donate_step3_review_btn">Revisar Lista (%d productos)</string>
+    <string name="donate_success_title">¡Aviso enviado!</string>
+    <string name="donate_success_msg">Tu donación fue registrada en %s. El equipo se pondrá en contacto pronto.</string>
+    <string name="donate_step_indicator">Paso %1$d: %2$s</string>
+    <string name="donate_step_counter">Step %d/3</string>
+    <string name="donate_step1_name">Información</string>
+    <string name="donate_step2_name">Tu Lista</string>
+    <string name="donate_step3_name">Catálogo</string>
+    <string name="donate_notif_identificada">Donación identificada</string>
+
+    <!-- Solicitar recursos -->
+    <string name="solicitar_step1_question">¿A qué centro pides ayuda?</string>
+    <string name="solicitar_step1_center_label">Centro de Acopio</string>
+    <string name="solicitar_step1_motivo_label">Motivo o detalles de la solicitud</string>
+    <string name="solicitar_step1_motivo_placeholder">Ej: Necesito víveres para una familia de 4 personas...</string>
+    <string name="solicitar_step1_name">Paso 1</string>
+    <string name="solicitar_step2_name">Paso 2</string>
+    <string name="solicitar_step3_name">Catálogo</string>
+    <string name="solicitar_step_indicator">Solicitar: %s</string>
+    <string name="solicitar_step_counter">Step %d/3</string>
+    <string name="solicitar_step2_title_local">Tu Lista de Pedido</string>
+    <string name="solicitar_step2_add_inventory">Agregar del Inventario</string>
+    <string name="solicitar_step2_empty_local">No has seleccionado nada aún</string>
+    <string name="solicitar_step2_btn_confirm">Confirmar Solicitud</string>
+    <string name="solicitar_max_stock">Max disponible: %d</string>
+    <string name="solicitar_step3_search_placeholder">Buscar en inventario...</string>
+    <string name="solicitar_step3_not_found_local">No hay stock de recursos en esta categoría</string>
+    <string name="solicitar_step3_review_btn_local">Ver mi Pedido (%d)</string>
+    <string name="solicitar_success_dialog_title">¡Solicitud enviada!</string>
+    <string name="solicitar_success_dialog_msg">Tu solicitud ha sido registrada en %s. Se te notificará cuando sea procesada.</string>
+    <string name="solicitar_success_btn">Aceptar</string>
+    <string name="solicitar_toast_success">Solicitud registrada con éxito</string>
+    <string name="solicitar_toast_max_stock">No puedes pedir más del stock disponible</string>
+    <string name="solicitar_toast_no_stock">Recurso sin stock disponible</string>
+
+    <!-- Accesibilidad general -->
+    <string name="cd_back">Volver</string>
+    <string name="cd_send">Enviar</string>
+    <string name="cd_notifications">Notificaciones</string>
+    <string name="btn_subscribe">Suscribirse al centro</string>
+    <string name="btn_subscribed">Suscrito ✓</string>
+    <string name="btn_unsubscribe">Cancelar suscripción</string>
+</resources>
